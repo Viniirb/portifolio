@@ -6,8 +6,8 @@ export const SITE_TITLE = 'Vinicius Rolim Barbosa — Engenheiro de Software Sê
 export const SITE_DESCRIPTION =
   'Engenheiro de Software Sênior com 6 anos de experiência em .NET, arquitetura distribuída, integrações, machine learning e IA aplicada. Modernização de ERP, módulo Financeiro e automação de sistemas críticos.'
 
-// Resume downloads, one per language. "Visual" is the designed version, "ATS" is plain text for recruiting systems.
+// Resume downloads, one per language. A single-column, text-based PDF that works for people and for ATS.
 export const CV_FILES = {
-  pt: { visual: '/Vinicius-Rolim-Barbosa-CV-PT.pdf', ats: '/Vinicius-Rolim-Barbosa-CV-PT-ATS.pdf' },
-  en: { visual: '/Vinicius-Rolim-Barbosa-Resume-EN.pdf', ats: '/Vinicius-Rolim-Barbosa-Resume-EN-ATS.pdf' },
+  pt: '/Vinicius-Rolim-Barbosa-CV-PT.pdf',
+  en: '/Vinicius-Rolim-Barbosa-Resume-EN.pdf',
 } as const
