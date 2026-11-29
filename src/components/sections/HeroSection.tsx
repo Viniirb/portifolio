@@ -159,7 +159,7 @@ export function HeroSection({ onNavigate }: HeroSectionProps) {
             {t.talk}
           </button>
           <a
-            href={CV_FILES[lang].visual}
+            href={CV_FILES[lang]}
             download
             className="px-8 py-[clamp(0.5rem,1.6vh,0.75rem)] font-mono text-sm tracking-widest uppercase text-white-muted hover:text-white border border-purple-subtle/50 hover:border-purple-glow transition-all flex items-center justify-center gap-2"
             aria-label={t.cvAria}

@@ -98,7 +98,7 @@ Portfólio full-stack desenvolvido para apresentar minha trajetória profissiona
 ┣ 📂 public/
 ┃ ┣ 📂 tech/                   # SVGs de tecnologias
 ┃ ┣ 📂 certs/                  # Miniaturas dos certificados
-┃ ┗ 📄 Vinicius-Rolim-Barbosa-{CV-PT,CV-PT-ATS,Resume-EN,Resume-EN-ATS}.pdf
+┃ ┗ 📄 Vinicius-Rolim-Barbosa-{CV-PT,Resume-EN}.pdf
 ┗ 📄 package.json
 ```
 ---

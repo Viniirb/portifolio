@@ -35,14 +35,7 @@ export function ContactSection() {
       icon: DownloadSimpleIcon,
       label: t.cv,
       ariaLabel: t.cvAria,
-      href: CV_FILES[lang].visual,
-      download: true,
-    },
-    {
-      icon: DownloadSimpleIcon,
-      label: t.cvAts,
-      ariaLabel: t.cvAtsAria,
-      href: CV_FILES[lang].ats,
+      href: CV_FILES[lang],
       download: true,
     },
     {

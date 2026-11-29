@@ -29,7 +29,7 @@ const pt = {
   },
   hero: {
     tag: '< Engenheiro de Software Sênior />',
-    lead: 'Especializado em .NET e modernização de sistemas críticos. Passei pela iBR Tecnologia: ERP distribuído, módulo Financeiro e machine learning aplicado a risco. Hoje contribuo com open source.',
+    lead: 'Especializado em .NET e modernização de sistemas críticos. Passei pela iBR Tecnologia: ERP distribuído, módulo Financeiro e machine learning aplicado a risco. Tenho um PR aberto no dotnet/machinelearning.',
     projects: 'Ver Projetos',
     projectsAria: 'Ver projetos',
     talk: 'Falar Comigo',
@@ -164,8 +164,6 @@ const pt = {
     whatsappMessage: 'Olá, Vinicius! Vi seu portfólio e gostaria de conversar sobre um projeto.',
     cv: 'Currículo (PDF)',
     cvAria: 'Baixar currículo em PDF',
-    cvAts: 'Currículo ATS (PDF)',
-    cvAtsAria: 'Baixar currículo em PDF, versão em texto simples para sistemas de recrutamento (ATS)',
   },
   footer: {
     built: 'Feito com Next.js & Framer Motion.',
@@ -197,7 +195,7 @@ const en: Strings = {
   },
   hero: {
     tag: '< Senior Software Engineer />',
-    lead: 'Specialized in .NET and the modernization of critical systems. At iBR Tecnologia: distributed ERP, the Finance module and machine learning applied to risk. Today I contribute to open source.',
+    lead: 'Specialized in .NET and the modernization of critical systems. At iBR Tecnologia: distributed ERP, the Finance module and machine learning applied to risk. I have an open pull request on dotnet/machinelearning.',
     projects: 'View Projects',
     projectsAria: 'View projects',
     talk: 'Talk to Me',
@@ -332,8 +330,6 @@ const en: Strings = {
     whatsappMessage: "Hi, Vinicius! I saw your portfolio and would like to talk about a project.",
     cv: 'Resume (PDF)',
     cvAria: 'Download resume as PDF',
-    cvAts: 'Resume ATS (PDF)',
-    cvAtsAria: 'Download resume as PDF, plain-text version for applicant tracking systems (ATS)',
   },
   footer: {
     built: 'Built with Next.js & Framer Motion.',

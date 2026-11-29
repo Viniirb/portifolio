@@ -8,7 +8,7 @@ export const projects: Project[] = [
     company: "iBR Tecnologia",
     period: { pt: "Abr 2026 – Nov 2026", en: "Apr 2026 – Nov 2026" },
     award: {
-      label: { pt: "Destaque do Mês · Set/2026", en: "Top Performer of the Month · Sep 2026" },
+      label: { pt: "Destaque do Mês · Out/2026", en: "Top Performer of the Month · Oct 2026" },
       detail: { pt: "pela excelência nas entregas.", en: "for delivery excellence." },
     },
     short: {
@@ -48,7 +48,7 @@ export const projects: Project[] = [
     },
     description: {
       pt: [
-        "Liderou, na Coopercargo, a migração do ERP legado para o Benner e, em seguida, do Benner para serviços próprios em .NET, incluindo saneamento e migração de centenas de milhares de registros.",
+        "Liderou, na Coopercargo, a migração do ERP legado para o Benner e, em seguida, do Benner para serviços próprios em .NET, incluindo saneamento e migração de mais de 1 bilhão de registros.",
         "Projetou a evolução de monólito para serviços .NET em soluções logísticas críticas, com foco em manutenibilidade e resiliência.",
         "Desenvolveu para outro cliente um assistente RAG, em produção, para consulta de dados em linguagem natural (Python, FastAPI, Gemini, ChromaDB, React). Mapeou o dicionário de dados de um SQL Server mal estruturado e implementou execução segura das consultas geradas, troca de modelos e controle de rate limit e tokens.",
         "Desenvolveu serviços e integrações com Azure Functions, Blob Storage e Microsoft Graph, jobs com Hangfire e APIs documentadas em OpenAPI com autenticação JWT.",
@@ -58,7 +58,7 @@ export const projects: Project[] = [
         "Administrou o Azure DevOps do projeto: repositórios, políticas de branch, pipelines de CI/CD e quadros Scrum.",
       ],
       en: [
-        "Led the ERP migration at client Coopercargo, first from the legacy system to Benner and then from Benner to in-house .NET services, including cleansing and migrating hundreds of thousands of records.",
+        "Led the ERP migration at client Coopercargo, first from the legacy system to Benner and then from Benner to in-house .NET services, including cleansing and migrating more than 1 billion records.",
         "Designed the evolution from a monolith to .NET services for business-critical logistics systems, focusing on maintainability and resilience.",
         "Built a production RAG assistant for another client that answers data questions in natural language (Python, FastAPI, Gemini, ChromaDB, React). Mapped the data dictionary of a poorly structured SQL Server database and implemented safe execution of generated queries, model switching and rate-limit/token handling.",
         "Developed services and integrations with Azure Functions, Blob Storage and Microsoft Graph, background jobs with Hangfire, and OpenAPI-documented APIs secured with JWT.",
